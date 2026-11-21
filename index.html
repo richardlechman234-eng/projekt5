@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- NÁVRH: kým web nie je kúpený a spustený, vyhľadávače ho nesmú indexovať (README → Ostrý režim) -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'self'; object-src 'none'; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0e6f66">
+  <title>Zubná ambulancia MUDr. Daniela Stanislavová – Karlova Ves, Bratislava</title>
+  <meta name="description" content="Ambulancia zubného lekárstva MUDr. Daniela Stanislavová, Poliklinika Karlova Ves, Líščie údolie 57, Bratislava. Preventívne prehliadky, výplne, stomatochirurgia, dentálna hygiena. Tel. 0904 515 183.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:site_name" content="Zubná ambulancia MUDr. Stanislavová">
+  <meta property="og:title" content="Zubná ambulancia MUDr. Daniela Stanislavová – Karlova Ves">
+  <meta property="og:description" content="Zdravý úsmev bez stresu. Prevencia, výplne, stomatochirurgia a dentálna hygiena v Poliklinike Karlova Ves. Objednajte sa online.">
+  <meta property="og:image" content="https://richardlechman234-eng.github.io/projekt5/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ilustrácia zubu a text Zubná ambulancia MUDr. Daniela Stanislavová, Karlova Ves">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script src="data.js?v=1"></script>
+  <!-- Štruktúrované dáta pre Google (typ Dentist) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Ambulancia zubného lekárstva – MUDr. Daniela Stanislavová",
+    "url": "https://richardlechman234-eng.github.io/projekt5/",
+    "telephone": "+421904515183",
+    "image": "https://richardlechman234-eng.github.io/projekt5/assets/og-image.png",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Líščie údolie 57 (Poliklinika Karlova Ves, 4. poschodie, dvere 403)",
+      "postalCode": "841 04",
+      "addressLocality": "Bratislava",
+      "addressRegion": "Bratislavský kraj",
+      "addressCountry": "SK"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 48.1574, "longitude": 17.0590 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Thursday"], "opens": "08:00", "closes": "14:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "13:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "13:00" }
+    ],
+    "medicalSpecialty": "Dentistry"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+
+  <!-- Horný pruh s kontaktom -->
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <span class="topbar-item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Poliklinika Karlova Ves, Líščie údolie 57</span>
+      <span class="topbar-item open-status" data-open-status></span>
+      <a class="topbar-item topbar-tel" href="tel:+421260264354">Pevná linka 02/602 643 54</a>
+    </div>
+  </div>
+
+  <!-- Navigácia (lepí sa hore) -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#uvod" aria-label="Zubná ambulancia MUDr. Stanislavová – na začiatok">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12c-5-4-13-5-17 0-5 6-3 15 0 21 2 5 3 13 4 18 1 4 6 4 7 0l3-11c1-3 5-3 6 0l3 11c1 4 6 4 7 0 1-5 2-13 4-18 3-6 5-15 0-21-4-5-12-4-17 0z"/></svg>
+        <span><strong>MUDr. Stanislavová</strong><small>zubná ambulancia</small></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Hlavná navigácia">
+        <a href="#sluzby">Služby</a>
+        <a href="#cennik">Cenník</a>
+        <a href="#hodiny">Hodiny</a>
+        <a href="#cesta">Ako sa k nám dostanete</a>
+        <a href="#faq">Otázky</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm nav-call" href="tel:+421904515183"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Zavolať</a>
+        <a class="btn btn-primary btn-sm" href="#objednat">Objednať sa</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Otvoriť menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="obsah">
+    <!-- 1. HERO -->
+    <section class="hero" id="uvod" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="eyebrow">Ambulancia zubného lekárstva · Karlova Ves</p>
+          <h1 id="hero-title">Zdravý úsmev <em>bez stresu.</em></h1>
+          <p class="hero-name">MUDr. Daniela Stanislavová</p>
+          <p class="lead">Preventívne prehliadky, ošetrenie zubov, stomatochirurgia a dentálna hygiena v Poliklinike Karlova Ves. Pokojne, zrozumiteľne a s cenou vopred.</p>
+          <p class="status-pill" data-open-status-pill><span class="dot" aria-hidden="true"></span><span data-open-text>Ordinačné hodiny nájdete nižšie</span></p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#objednat">Objednať sa online</a>
+            <a class="btn btn-ghost btn-lg" href="tel:+421904515183">Zavolať 0904 515 183</a>
+          </div>
+          <ul class="hero-facts">
+            <li>Zmluvy s VšZP a Dôverou</li>
+            <li>4. poschodie, dvere 403</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="hero-tooth" viewBox="0 0 240 260">
+            <defs>
+              <linearGradient id="htg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset="1" stop-color="#d9f2ec"/>
+              </linearGradient>
+            </defs>
+            <circle class="ht-ring" cx="120" cy="125" r="112"/>
+            <circle class="ht-ring ht-ring2" cx="120" cy="125" r="92"/>
+            <path class="ht-fill" d="M120 50c-14-11-38-14-50 0-14 17-9 42 0 60 6 13 9 37 12 52 3 12 17 12 20 0l8-31c3-9 17-9 20 0l8 31c3 12 17 12 20 0 3-15 6-39 12-52 9-18 14-43 0-60-12-14-36-11-50 0z"/>
+            <path class="ht-line" d="M120 50c-14-11-38-14-50 0-14 17-9 42 0 60 6 13 9 37 12 52 3 12 17 12 20 0l8-31c3-9 17-9 20 0l8 31c3 12 17 12 20 0 3-15 6-39 12-52 9-18 14-43 0-60-12-14-36-11-50 0z"/>
+            <path class="ht-shine" d="M84 66c-8 6-9 18-5 28"/>
+            <g class="ht-spark"><path d="M186 58l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+            <g class="ht-spark ht-spark2"><path d="M52 160l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERAKTÍVNY CHRUP -->
+    <section class="section chart-section" id="chrup" aria-labelledby="chrup-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Interaktívny chrup</p>
+          <h2 id="chrup-title">Kde vás to trápi?</h2>
+          <p class="lead">Ukážte na zub alebo ďasno a zistite, ako vám pomôžeme. Ovládate myšou, dotykom aj šípkami na klávesnici.</p>
+        </div>
+        <div class="chart-layout reveal">
+          <div class="chart-stage">
+            <div class="chart-svg" id="chart" role="group" aria-label="Interaktívny model chrupu – horná a dolná čeľusť. Šípkami vyberte zub, Enter zobrazí službu."></div>
+            <div class="chart-zones" role="toolbar" aria-label="Rýchly výber oblasti" id="chart-zones">
+              <button type="button" class="zone-chip" data-zone="all">Celý chrup</button>
+              <button type="button" class="zone-chip" data-zone="molar">Stoličky</button>
+              <button type="button" class="zone-chip" data-zone="front">Predné zuby</button>
+              <button type="button" class="zone-chip" data-zone="wisdom">Zuby múdrosti</button>
+              <button type="button" class="zone-chip" data-zone="gum">Ďasná</button>
+              <button type="button" class="zone-chip" data-zone="rtg">RTG</button>
+            </div>
+          </div>
+          <aside class="chart-card" id="chart-card" aria-live="polite">
+            <div class="chart-card-empty" id="chart-empty">
+              <svg viewBox="0 0 48 48" class="pointer-ico" aria-hidden="true"><path d="M18 6v20l-5-4c-2-2-5 1-3 3l10 13c2 3 5 4 8 4h4c6 0 10-4 10-10V22c0-2-3-2-3 0v-2c0-2-3-2-3 0v-2c0-2-3-2-3 0v-2c0-2-3-2-3 0V6c0-3-5-3-5 0z"/></svg>
+              <p><strong>Vyberte zub alebo oblasť.</strong><br>Ukážeme vám, čo s ním vieme urobiť, a môžete sa rovno objednať.</p>
+            </div>
+            <div class="chart-card-body" id="chart-body" hidden>
+              <p class="card-kicker" id="cc-kicker"></p>
+              <h3 id="cc-title"></h3>
+              <p id="cc-desc"></p>
+              <ul class="ticks" id="cc-points"></ul>
+              <p class="cc-price"><span>Cena</span><strong id="cc-price"></strong></p>
+              <div class="row-actions">
+                <button type="button" class="btn btn-primary" id="cc-book">Objednať</button>
+                <a class="btn btn-ghost" href="#cennik">Cenník</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RÝCHLE FAKTY -->
+    <section class="facts" aria-label="Rýchle fakty">
+      <div class="wrap facts-row">
+        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>VšZP a Dôvera</strong><span>zmluvné poisťovne</span></div></div>
+        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><div><strong>Prevencia hradená</strong><span>poisťovňou [overiť podmienky]</span></div></div>
+        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg><div><strong>Moderné vybavenie</strong><span>[DOPLNÍ AMBULANCIA]</span></div></div>
+        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 16V8h4a2.5 2.5 0 0 1 0 5H9"/></svg><div><strong>Poliklinika s parkovaním</strong><span>parkovisko pod terasou</span></div></div>
+      </div>
+    </section>
+
+    <!-- 4. AKO TO FUNGUJE -->
+    <section class="section" id="postup" aria-labelledby="postup-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Ako to funguje</p>
+          <h2 id="postup-title">Štyri kroky k zdravým zubom</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span class="step-num">1</span><h3>Objednáte sa</h3><p>Online cez formulár alebo telefonicky. Vyberiete si službu a čas, ktorý vám vyhovuje.</p></li>
+          <li class="reveal"><span class="step-num">2</span><h3>Potvrdíme termín</h3><p>Žiadosť skontrolujeme a termín vám potvrdíme telefonicky alebo e-mailom.</p></li>
+          <li class="reveal"><span class="step-num">3</span><h3>Ošetrenie</h3><p>Lekárka vám vysvetlí, čo treba urobiť a koľko to bude stáť – ešte pred ošetrením.</p></li>
+          <li class="reveal"><span class="step-num">4</span><h3>Kontrola a prevencia</h3><p>Dohodneme ďalšiu kontrolu, aby drobný problém nikdy nenarástol na veľký.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. SLUŽBY -->
+    <section class="section section-mint" id="sluzby" aria-labelledby="sluzby-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Služby</p>
+          <h2 id="sluzby-title">S čím vám pomôžeme</h2>
+          <p class="lead">Kompletná starostlivosť o zuby dospelých pacientov pod jednou strechou.</p>
+        </div>
+        <div class="services" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. O AMBULANCII -->
+    <section class="section" id="o-nas" aria-labelledby="onas-title">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">O ambulancii</p>
+          <h2 id="onas-title">Zubárka, ku ktorej sa nebojíte ísť</h2>
+          <p class="lead">[DOPLNÍ AMBULANCIA – pár viet o lekárke: vzdelanie, zameranie, prístup k pacientom. Napr. ako dlho ordinuje v Karlovej Vsi a na čo sa špecializuje.]</p>
+          <ul class="ticks">
+            <li>Ambulancia v Poliklinike Karlova Ves, 4. poschodie</li>
+            <li>Stomatológia, stomatochirurgia a dentálna hygiena</li>
+            <li>Chirurgické dni: utorok a štvrtok</li>
+            <li>[DOPLNÍ AMBULANCIA – ďalšia výhoda, napr. sestra / dentálna hygienička]</li>
+          </ul>
+        </div>
+        <figure class="photo-ph reveal">
+          <svg viewBox="0 0 400 300" aria-hidden="true">
+            <rect width="400" height="300" rx="28" class="ph-bg"/>
+            <path class="ph-shape" d="M60 230c40-60 90-90 140-80s90 40 140 20v80H60z"/>
+            <circle class="ph-sun" cx="300" cy="90" r="30"/>
+            <rect x="150" y="110" width="100" height="70" rx="12" class="ph-cam"/>
+            <circle cx="200" cy="145" r="20" class="ph-lens"/>
+          </svg>
+          <figcaption>Fotka ambulancie [DOPLNÍ AMBULANCIA]</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 7. CENNÍK -->
+    <section class="section section-warm" id="cennik" aria-labelledby="cennik-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Cenník</p>
+          <h2 id="cennik-title">Orientačný cenník</h2>
+          <p class="lead">Orientačný cenník – presnú cenu povie lekárka pred ošetrením. Pri zákrokoch hradených poisťovňou platíte len nadštandard, ktorý si sami zvolíte.</p>
+        </div>
+        <div class="pricing reveal" id="pricing"></div>
+        <p class="note">„Hradí poisťovňa“ = v rozsahu a za podmienok zdravotnej poisťovne pacienta. Ceny sú v eurách. [DOPLNÍ AMBULANCIA – úplný platný cenník; overiť povinnosti zverejnenia cien]</p>
+      </div>
+    </section>
+
+    <!-- 8. POISŤOVNE + 9. HODINY -->
+    <section class="section" id="hodiny" aria-labelledby="hodiny-title">
+      <div class="wrap split split-top">
+        <div class="reveal">
+          <p class="eyebrow">Ordinačné hodiny</p>
+          <h2 id="hodiny-title">Kedy ordinujeme</h2>
+          <p class="status-pill" data-open-status-pill><span class="dot" aria-hidden="true"></span><span data-open-text></span></p>
+          <table class="hours-table">
+            <caption class="sr-only">Ordinačné hodiny po dňoch</caption>
+            <thead><tr><th scope="col">Deň</th><th scope="col">Čas</th><th scope="col"><span class="sr-only">Poznámka</span></th></tr></thead>
+            <tbody id="hours-body"></tbody>
+          </table>
+          <p class="note">Počas sviatkov a dovolenky neordinujeme. Mimo ordinačných hodín sa obráťte na <a href="https://bratislavskykraj.sk/zdravie/ambulantna-pohotovostna-sluzba/" target="_blank" rel="noopener noreferrer">zubnú pohotovosť</a>.</p>
+        </div>
+        <div class="insurers-card reveal" id="poistovne" aria-labelledby="poist-title">
+          <p class="eyebrow">Poisťovne</p>
+          <h2 id="poist-title" class="h3">Zmluvné zdravotné poisťovne</h2>
+          <ul class="insurers" id="insurers"></ul>
+          <p class="note">Podľa registra Bratislavského samosprávneho kraja. Ste poistencom inej poisťovne? Zavolajte nám. [DOPLNÍ AMBULANCIA – Union?]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. REZERVÁCIA -->
+    <section class="section section-mint" id="objednat" aria-labelledby="obj-title">
+      <div class="wrap booking-wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Objednanie</p>
+          <h2 id="obj-title">Objednajte sa online</h2>
+          <p class="lead">Vyberte službu, deň a čas. Pri akútnej bolesti nám radšej <a href="tel:+421904515183">zavolajte</a>.</p>
+          <p class="demo-note" id="demo-note" hidden>Demo režim – formulár nič neodosiela, len ukáže, ako bude fungovať.</p>
+        </div>
+
+        <form class="booking reveal" id="booking" novalidate>
+          <div class="b-step">
+            <h3 class="b-title"><span>1</span>Služba</h3>
+            <label class="field">Čo potrebujete?
+              <select name="service" id="b-service" required></select>
+            </label>
+            <p class="field-hint" id="b-service-hint" hidden></p>
+          </div>
+
+          <div class="b-step">
+            <h3 class="b-title"><span>2</span>Deň a čas</h3>
+            <div class="cal" id="cal"></div>
+            <div class="slots-wrap">
+              <p class="slots-title" id="slots-title">Najprv vyberte deň v kalendári.</p>
+              <div class="slots" id="slots" role="radiogroup" aria-labelledby="slots-title"></div>
+            </div>
+          </div>
+
+          <div class="b-step">
+            <h3 class="b-title"><span>3</span>Vaše údaje</h3>
+            <div class="field-row">
+              <label class="field">Meno a priezvisko<input name="name" autocomplete="name" maxlength="100" required></label>
+              <label class="field">Telefón<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="09xx xxx xxx" maxlength="30" required></label>
+            </div>
+            <label class="field">E-mail<input name="email" type="email" autocomplete="email" inputmode="email" placeholder="vas@email.sk" maxlength="200" required></label>
+            <fieldset class="field radios">
+              <legend>Som nový pacient</legend>
+              <label><input type="radio" name="new_patient" value="yes"> Áno</label>
+              <label><input type="radio" name="new_patient" value="no" checked> Nie</label>
+            </fieldset>
+            <label class="field">Poznámka (nepovinné)
+              <textarea name="note" rows="3" maxlength="300" aria-describedby="note-warn"></textarea>
+            </label>
+            <p class="field-warn" id="note-warn">Nepíšte sem podrobnosti o zdravotnom stave, stačí stručne, napr. bolesť zuba.</p>
+
+            <!-- ochrana proti spamu: ľudia toto pole nevidia, roboty ho vyplnia -->
+            <div class="hp" aria-hidden="true"><label>Webová stránka<input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+            <label class="check">
+              <input type="checkbox" name="consent" required>
+              <span>Súhlasím so spracovaním údajov na účel objednania podľa <a href="ochrana-osobnych-udajov.html">Ochrany osobných údajov</a> a s <a href="podmienky-objednavania.html">Podmienkami objednávania</a>.</span>
+            </label>
+            <p class="form-legal" id="b-legal">Objednávka je nezáväzná žiadosť o termín – platí až naše potvrdenie telefonicky alebo e-mailom. Údaje použijeme len na vybavenie objednávky a 12 mesiacov po termíne ich anonymizujeme.</p>
+          </div>
+
+          <div class="b-summary" id="b-summary" aria-live="polite"></div>
+          <p class="form-error" id="b-error" role="alert" hidden></p>
+          <button class="btn btn-primary btn-lg btn-block" type="submit" id="b-submit">Odoslať žiadosť o termín</button>
+        </form>
+
+        <div class="booking-done" id="b-done" hidden tabindex="-1" role="status">
+          <svg class="done-ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="m20 33 8 8 16-17"/></svg>
+          <h3>Žiadosť o termín sme prijali</h3>
+          <p id="b-done-text"></p>
+          <div class="code-box">
+            <span>Rezervačný kód</span>
+            <strong id="b-code"></strong>
+          </div>
+          <p class="note">Uložte si kód a odkaz na zrušenie – pozvánka do kalendára ich obsahuje.</p>
+          <div class="row-actions center">
+            <button class="btn btn-primary" type="button" id="b-ics">Pridať do kalendára</button>
+            <a class="btn btn-ghost" id="b-cancel" href="zrusit.html">Zrušiť termín</a>
+            <button class="btn btn-ghost" type="button" id="b-again">Nová žiadosť</button>
+          </div>
+          <p class="demo-note" id="b-demo" hidden>Demo režim – nič sa neodoslalo. Žiadosť je uložená iba vo vašom prehliadači (vidno ju v ukážke administrácie).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. RECENZIE -->
+    <section class="section" id="recenzie" aria-labelledby="rec-title">
+      <div class="wrap">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow">Recenzie</p>
+            <h2 id="rec-title">Čo hovoria pacienti</h2>
+          </div>
+          <p class="rating-big" id="rating-big"><strong>[DOPLNÍ AMBULANCIA]</strong><span>hodnotenie a počet recenzií na Google</span></p>
+        </div>
+        <div class="reviews">
+          <figure class="review reveal"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>[Citát z recenzie – vybrať so súhlasom autora]</blockquote><figcaption>[Meno pacienta]</figcaption></figure>
+          <figure class="review reveal"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>[Citát z recenzie – vybrať so súhlasom autora]</blockquote><figcaption>[Meno pacienta]</figcaption></figure>
+          <figure class="review reveal"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>[Citát z recenzie – vybrať so súhlasom autora]</blockquote><figcaption>[Meno pacienta]</figcaption></figure>
+        </div>
+        <div class="row-actions center">
+          <a class="btn btn-ghost" data-g="reviewsUrl" href="https://www.google.com/maps/search/?api=1&amp;query=MUDr.+Daniela+Stanislavov%C3%A1%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer">Všetky recenzie na Google</a>
+          <a class="btn btn-primary" data-g="writeReviewUrl" href="https://www.google.com/maps/search/?api=1&amp;query=MUDr.+Daniela+Stanislavov%C3%A1%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer">Napísať recenziu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section class="section section-warm" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <div class="reveal">
+          <p class="eyebrow">Časté otázky</p>
+          <h2 id="faq-title">Otázky a odpovede</h2>
+          <p class="lead">Nenašli ste odpoveď? Zavolajte nám na <a href="tel:+421904515183">0904 515 183</a>.</p>
+        </div>
+        <div class="faq reveal" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 13. AKO SA K NÁM DOSTANETE -->
+    <section class="section" id="cesta" aria-labelledby="cesta-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Cesta</p>
+          <h2 id="cesta-title">Ako sa k nám dostanete</h2>
+          <p class="lead">Poliklinika Karlova Ves, Líščie údolie 57, 841 04 Bratislava · pavilón pre dospelých, 4. poschodie, dvere č. 403.</p>
+          <div class="row-actions">
+            <a class="btn btn-primary" data-g="mapsUrl" href="https://www.google.com/maps/search/?api=1&amp;query=Poliklinika+Karlova+Ves%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer">Otvoriť v Google Maps</a>
+            <a class="btn btn-ghost" data-g="navigateUrl" href="https://www.google.com/maps/dir/?api=1&amp;destination=Poliklinika+Karlova+Ves%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer">Navigovať sem</a>
+            <a class="btn btn-ghost" href="https://imhd.sk/ba/planovac-cesty" target="_blank" rel="noopener noreferrer">Naplánovať cestu MHD</a>
+          </div>
+        </div>
+
+        <div class="route-grid">
+          <div class="transit reveal">
+            <h3>MHD</h3>
+            <div id="transit"></div>
+            <p class="note">Aktuálne odchody nájdete na <a href="https://imhd.sk/ba" target="_blank" rel="noopener noreferrer">imhd.sk</a>.</p>
+          </div>
+          <div class="reveal">
+            <div class="map-box" id="map">
+              <svg class="map-ph" viewBox="0 0 400 260" aria-hidden="true">
+                <rect width="400" height="260" class="mp-bg"/>
+                <path class="mp-park" d="M0 190c60-20 120-10 170 10s120 30 230 0v60H0z"/>
+                <path class="mp-road" d="M-10 120C80 100 160 140 230 120s120-60 190-50"/>
+                <path class="mp-road mp-road2" d="M120 -10c10 80 30 150 10 280"/>
+                <path class="mp-tram" d="M-10 140C80 120 160 160 230 140s120-60 190-50"/>
+                <g class="mp-pin" transform="translate(196 70)"><path d="M0 52s-24-21-24-40a24 24 0 0 1 48 0c0 19-24 40-24 40z"/><circle cx="0" cy="12" r="8"/></g>
+              </svg>
+              <div class="map-consent">
+                <p>Mapu Google načítame až po vašom kliknutí. Google pri tom získa vašu IP adresu a môže uložiť cookies. <a href="cookies.html">Viac o cookies</a></p>
+                <button class="btn btn-primary" id="map-load" type="button">Zobraziť mapu</button>
+              </div>
+            </div>
+            <div class="car-card">
+              <h3>Autom</h3>
+              <p id="parking-text"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="inside reveal">
+          <h3>V budove</h3>
+          <ol class="inside-steps">
+            <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M24 42V30M18 20h12"/></svg><strong>Vchod</strong><span>Hlavný vchod Polikliniky Karlova Ves, pavilón pre dospelých</span></li>
+            <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="36" rx="3"/><path d="m19 18 5-5 5 5M19 30l5 5 5-5"/></svg><strong>Výťah alebo schody</strong><span>Vyjdite na 4. poschodie</span></li>
+            <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38h8v-8h8v-8h8v-8h8"/></svg><strong>4. poschodie</strong><span>Sledujte označenie ambulancií</span></li>
+            <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="6" width="22" height="36" rx="2"/><circle cx="30" cy="25" r="1.8"/></svg><strong>Dvere č. 403</strong><span>Zubná ambulancia MUDr. Stanislavová</span></li>
+          </ol>
+          <p class="note">Bezbariérový prístup do ambulancie: [DOPLNÍ AMBULANCIA]. Z parkoviska vedie bezbariérový vstup výťahom [overiť].</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. KONTAKT -->
+    <section class="section section-deep" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="kontakt-title">Sme tu pre váš úsmev</h2>
+          <p class="status-pill on-dark" data-open-status-pill><span class="dot" aria-hidden="true"></span><span data-open-text></span></p>
+          <div class="row-actions">
+            <a class="btn btn-light btn-lg" href="tel:+421904515183">Zavolať 0904 515 183</a>
+            <a class="btn btn-outline-light btn-lg" href="#objednat">Objednať sa</a>
+          </div>
+        </div>
+        <dl class="contact-list reveal">
+          <div><dt>Mobil</dt><dd><a href="tel:+421904515183">0904 515 183</a></dd></div>
+          <div><dt>Pevná linka</dt><dd><a href="tel:+421260264354">02/602 643 54</a></dd></div>
+          <div><dt>E-mail</dt><dd id="contact-email">[DOPLNÍ AMBULANCIA]</dd></div>
+          <div><dt>Adresa</dt><dd>Poliklinika Karlova Ves<br>Líščie údolie 57, 841 04 Bratislava<br>4. poschodie, dvere 403</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong class="footer-name">MUDr. Daniela Stanislavová</strong>
+        <p>Ambulancia zubného lekárstva<br>Líščie údolie 57, 841 04 Bratislava<br>IČO: 31759904</p>
+      </div>
+      <div>
+        <strong>Informácie</strong>
+        <p><a href="ochrana-osobnych-udajov.html">Ochrana osobných údajov</a><br><a href="cookies.html">Cookies</a><br><a href="podmienky-objednavania.html">Podmienky objednávania</a><br><a href="zrusit.html">Zrušiť termín</a><br><button type="button" class="linklike" data-cookie-settings>Nastavenia cookies</button></p>
+      </div>
+      <div>
+        <strong>Dozor</strong>
+        <p>Úrad pre dohľad nad zdravotnou starostlivosťou (<a href="https://www.udzs-sk.sk" target="_blank" rel="noopener noreferrer">udzs-sk.sk</a>)<br>Povolenie: Bratislavský samosprávny kraj [DOPLNÍ AMBULANCIA – číslo povolenia]</p>
+      </div>
+    </div>
+    <div class="wrap footer-row">
+      <span>© 2026 MUDr. Daniela Stanislavová</span>
+      <span>Web bez sledovacích cookies a analytiky.</span>
+    </div>
+  </footer>
+
+  <!-- Mobil: akcie vždy po ruke -->
+  <nav class="action-bar" id="action-bar" aria-label="Rýchle akcie">
+    <a href="tel:+421904515183"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Zavolať</a>
+    <a href="#objednat" class="primary"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Objednať</a>
+    <a data-g="navigateUrl" href="https://www.google.com/maps/dir/?api=1&amp;destination=Poliklinika+Karlova+Ves%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Navigovať</a>
+  </nav>
+
+  <script src="common.js?v=1" defer></script>
+  <script src="consent.js?v=1" defer></script>
+  <script src="site.js?v=1" defer></script>
+  <script src="chrup.js?v=1" defer></script>
+  <script src="booking.js?v=1" defer></script>
+</body>
+</html>

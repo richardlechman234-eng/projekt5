@@ -1,0 +1,5 @@
+Fonty sú uložené lokálne (bez Google Fonts CDN).
+
+Fraunces – © The Fraunces Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org)
+  zdroj: @fontsource-variable/fraunces 5.1.0
+Inter – © The Inter Project Authors, SIL Open Font License 1.1 (https://openfontlicense.org)
