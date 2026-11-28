@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://richardlechman234-eng.github.io/projekt5/sitemap.xml

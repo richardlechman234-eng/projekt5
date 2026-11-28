@@ -161,11 +161,8 @@
     title: document.getElementById('cc-title'),
     desc: document.getElementById('cc-desc'),
     points: document.getElementById('cc-points'),
-    price: document.getElementById('cc-price'),
-    book: document.getElementById('cc-book')
+    price: document.getElementById('cc-price')
   };
-  let currentService = null;
-  card.book.addEventListener('click', () => { if (currentService) U.book(currentService); });
 
   function priceFor(serviceId) {
     const it = D.priceList.flatMap((c) => c.items).find((x) => x.service === serviceId);
@@ -176,7 +173,6 @@
   function showCard(serviceId, kicker) {
     const svc = D.services.find((x) => x.id === serviceId);
     if (!svc) return;
-    currentService = serviceId;
     card.empty.hidden = true;
     card.body.hidden = false;
     // reštart animácie karty
@@ -188,7 +184,6 @@
     card.desc.textContent = svc.desc;
     card.points.replaceChildren(...svc.points.map((p) => h('li', { text: p })));
     card.price.textContent = priceFor(serviceId);
-    card.book.setAttribute('aria-label', `Objednať: ${svc.name}`);
   }
 
   /* ---------- výber ---------- */

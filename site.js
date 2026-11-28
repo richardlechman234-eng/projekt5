@@ -26,12 +26,6 @@
   /* ---------- odkazy na Google (z data.js) ---------- */
   document.querySelectorAll('[data-g]').forEach((a) => { if (D.google[a.dataset.g]) a.href = D.google[a.dataset.g]; });
 
-  /* ---------- objednanie konkrétnej služby (z chrupu, služieb, cenníka) ---------- */
-  function book(serviceId) {
-    window.dispatchEvent(new CustomEvent('zub:book', { detail: { id: serviceId } }));
-  }
-  U.book = book;
-
   /* ---------- ordinačné hodiny + stav ---------- */
   const DAY_CAP = ['', 'Pondelok', 'Utorok', 'Streda', 'Štvrtok', 'Piatok', 'Sobota', 'Nedeľa'];
   const DAY_IN = ['', 'v pondelok', 'v utorok', 'v stredu', 'vo štvrtok', 'v piatok', 'v sobotu', 'v nedeľu'];
@@ -100,7 +94,7 @@
         h('div', { class: 'svc-ico' }, icon(svc.icon)),
         h('h3', {}, svc.name, svc.verify ? h('span', { class: 'badge', text: 'overiť' }) : null),
         h('p', { text: svc.short }),
-        h('button', { type: 'button', class: 'svc-link', 'aria-label': `Objednať: ${svc.name}`, onclick: () => book(svc.id), text: 'Objednať' })
+        h('a', { class: 'svc-link', href: '#objednat', 'aria-label': `Objednať sa: ${svc.name}`, text: 'Objednať sa' })
       ));
     });
   }
@@ -116,17 +110,14 @@
         tbody.append(h('tr', {},
           h('td', { text: it.name }),
           h('td', { class: 'p-inc', text: it.includes }),
-          h('td', { class: 'p-price' }, pt ? h('span', { class: pt.includes('[') ? 'p-fill' : '', text: pt }) : h('span', { class: 'p-ins', text: 'hradí poisťovňa' })),
-          h('td', { class: 'p-act' }, h('button', {
-            type: 'button', class: 'btn btn-ghost btn-sm', 'aria-label': `Objednať: ${it.name}`, onclick: () => book(it.service), text: 'Objednať'
-          }))
+          h('td', { class: 'p-price' }, pt ? h('span', { class: pt.includes('[') ? 'p-fill' : '', text: pt }) : h('span', { class: 'p-ins', text: 'hradí poisťovňa' }))
         ));
       });
       pricing.append(h('details', { class: 'price-cat', open: idx === 0 },
         h('summary', {}, h('span', {}, cat.category, h('small', { text: `${cat.items.length} položky` })), h('span', { class: 'chev', 'aria-hidden': 'true' })),
         h('table', { class: 'price-table' },
           h('caption', { class: 'sr-only', text: `Cenník – ${cat.category}` }),
-          h('thead', {}, h('tr', {}, h('th', { scope: 'col', text: 'Služba' }), h('th', { scope: 'col', text: 'Čo zahŕňa' }), h('th', { scope: 'col', text: 'Cena' }), h('th', { scope: 'col' }, h('span', { class: 'sr-only', text: 'Objednanie' })))),
+          h('thead', {}, h('tr', {}, h('th', { scope: 'col', text: 'Služba' }), h('th', { scope: 'col', text: 'Čo zahŕňa' }), h('th', { scope: 'col', text: 'Cena' }))),
           tbody)
       ));
     });

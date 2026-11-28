@@ -2,7 +2,7 @@
    ÚDAJE WEBU NA JEDNOM MIESTE
    ---------------------------------------------------------------------
    Tu sa upravuje všetko, čo sa na webe mení: kontakty, ordinačné hodiny,
-   služby, cenník, poisťovne, otázky (FAQ), rezervácie a Supabase.
+   služby, cenník, poisťovne a otázky (FAQ).
    Stránky si tieto údaje načítajú samy – v HTML ich netreba prepisovať.
 
    Pravidlá úprav (aj pre laika):
@@ -34,7 +34,7 @@ window.ZUB = {
   slogan: 'Zdravý úsmev bez stresu.',
   ico: '31759904',
   email: '',                         // [DOPLNÍ AMBULANCIA] – e-mail pre pacientov (prázdne = nezobrazí sa)
-  web: 'https://richardlechman234-eng.github.io/projekt5/',   // adresa webu (pre odkazy v .ics a zrušenie)
+  web: 'https://richardlechman234-eng.github.io/projekt5/',   // adresa webu
 
   phone: '+421904515183',            // hlavné číslo (mobil) – použije sa v tlačidlách „Zavolať“
   phoneDisplay: '0904 515 183',
@@ -74,18 +74,9 @@ window.ZUB = {
     'DÔVERA zdravotná poisťovňa'
   ],
 
-  /* --------------------------- REZERVÁCIE ---------------------------- */
-  booking: {
-    slotMinutes: 30,          // dĺžka jedného termínu v minútach
-    daysAhead: 60,            // na koľko dní dopredu sa dá objednať
-    minHoursAhead: 2,         // najskorší termín = teraz + toľko hodín
-    cancelHoursBefore: 24,    // zrušenie online najneskôr X hodín pred termínom (to isté je v supabase/schema.sql)
-    retentionMonths: 12,      // po koľkých mesiacoch od termínu sa osobné údaje anonymizujú (aj v schema.sql)
-    lastSlotBeforeClose: true // posledný termín končí presne o zatváracej hodine
-  },
-
-  /* Sviatky SR (dni pracovného pokoja) – v tieto dni sa nedá objednať.
+  /* Sviatky SR (dni pracovného pokoja).
      Formát RRRR-MM-DD. Na začiatku roka doplňte nový rok.
+     V tieto dni ukazuje stav „Zatvorené“.
      1. 9. a 17. 11. 2027: stav po zmenách zákona 241/1993 Z. z. treba overiť. */
   holidays: [
     '2026-12-24', '2026-12-25', '2026-12-26',
@@ -100,9 +91,8 @@ window.ZUB = {
   ],
 
   /* ----------------------------- SLUŽBY ------------------------------
-     id     – technický názov (nemeniť, používa ho chrup, cenník aj rezervácia)
+     id     – technický názov (nemeniť, používa ho chrup a cenník)
      icon   – názov ikony (pozri ICONS v site.js)
-     days   – (nepovinné) dni, kedy sa dá službu objednať online (2 = utorok, 4 = štvrtok)
      verify – true = ambulancia musí potvrdiť, že službu poskytuje                       */
   services: [
     {
@@ -124,7 +114,7 @@ window.ZUB = {
       points: ['Výplne vo farbe zuba', 'Oprava odlomenej hrany', '[DOPLNÍ AMBULANCIA]']
     },
     {
-      id: 'chirurgia', name: 'Stomatochirurgia a extrakcie', icon: 'scalpel', days: [2, 4],
+      id: 'chirurgia', name: 'Stomatochirurgia a extrakcie', icon: 'scalpel',
       short: 'Trhanie zubov vrátane zubov múdrosti. Chirurgické dni: utorok a štvrtok.',
       desc: 'Extrakcie zubov a menšie chirurgické zákroky v ústnej dutine. Chirurgické ošetrenia plánujeme na utorok a štvrtok.',
       points: ['Extrakcia zuba', 'Zuby múdrosti', 'Ošetrenie po zákroku a kontrola', 'Lokálna anestézia']
@@ -144,7 +134,7 @@ window.ZUB = {
     {
       id: 'akutne', name: 'Akútna bolesť zuba', icon: 'bolt',
       short: 'Bolí vás zub? Zavolajte, pokúsime sa vás vziať čo najskôr.',
-      desc: 'Pri akútnej bolesti nám radšej zavolajte – termín online je len žiadosť a pri bolesti nechcete čakať na potvrdenie.',
+      desc: 'Pri akútnej bolesti nám počas ordinačných hodín zavolajte. Povieme vám, kedy môžete prísť, a pokúsime sa vás zaradiť ešte v ten deň.',
       points: ['Utíšenie bolesti', 'Diagnostika príčiny', 'Prvé ošetrenie', 'Plán ďalšej liečby']
     }
   ],
@@ -152,7 +142,7 @@ window.ZUB = {
   /* ------------------------------ CENNÍK -----------------------------
      price: 'insurance' = „hradí poisťovňa“ (podľa podmienok poisťovne)
             alebo text, napr. 'od 35 €'
-     service: id služby, ktorá sa predvyplní po kliknutí na „Objednať“      */
+     service: id služby (cena sa ukáže aj v karte interaktívneho chrupu)   */
   priceList: [
     {
       category: 'Prevencia a vyšetrenie',
@@ -248,7 +238,7 @@ window.ZUB = {
   faq: [
     {
       q: 'Prijímate nových pacientov?',
-      a: '[DOPLNÍ AMBULANCIA – áno / nie / len v obmedzenom počte]. Pri objednávke stačí zaškrtnúť „Som nový pacient“ a my sa vám ozveme.'
+      a: '[DOPLNÍ AMBULANCIA – áno / nie / len v obmedzenom počte]. Pri objednávaní telefonicky povedzte, že ste u nás prvýkrát.'
     },
     {
       q: 'Čo si priniesť na prvú návštevu?',
@@ -260,28 +250,16 @@ window.ZUB = {
       link: { text: 'Zubné pohotovosti v Bratislave (BSK)', href: 'https://bratislavskykraj.sk/zdravie/ambulantna-pohotovostna-sluzba/' }
     },
     {
-      q: 'Ako zrušiť termín?',
-      a: 'Po objednaní dostanete odkaz „Zrušiť termín“ a krátky rezervačný kód (nájdete ich aj v pozvánke do kalendára). Cez odkaz zrušíte termín online najneskôr 24 hodín vopred. Ak odkaz nemáte, na stránke zrušenia zadajte rezervačný kód a telefón. Neskôr nám prosím zavolajte na 0904 515 183.',
-      link: { text: 'Zrušiť termín', href: 'zrusit.html' }
+      q: 'Ako sa objednať a ako zrušiť termín?',
+      a: 'Objednávame telefonicky počas ordinačných hodín na 0904 515 183 alebo 02/602 643 54. Ak nemôžete prísť, zavolajte nám prosím čo najskôr, aspoň deň vopred – termín dostane iný pacient.'
     },
     {
       q: 'Robíte dentálnu hygienu?',
-      a: 'Áno, dentálna hygiena patrí medzi naše služby (podľa registra BSK). Objednať sa môžete cez formulár alebo telefonicky. [DOPLNÍ AMBULANCIA – kto ju robí, dĺžka a cena]'
+      a: 'Áno, dentálna hygiena patrí medzi naše služby (podľa registra BSK). Objednať sa môžete telefonicky. [DOPLNÍ AMBULANCIA – kto ju robí, dĺžka a cena]'
     },
     {
       q: 'Hradí preventívnu prehliadku poisťovňa?',
       a: 'Preventívnu prehliadku u zubára hradí zdravotná poisťovňa dospelým spravidla raz ročne, deťom dvakrát ročne. Ambulancia má zmluvu s VšZP a Dôverou. Presné podmienky si overte u svojej poisťovne. [DOPLNÍ AMBULANCIA – potvrdiť]'
     }
-  ],
-
-  /* ----------------------------- SUPABASE ----------------------------
-     Kam sa ukladajú rezervácie. Kým je url prázdne, web beží v DEMO režime
-     (nič sa neodošle, všetko sa len ukáže v prehliadači).
-     url a publishableKey nájdete v Supabase: Project Settings → API Keys.
-     Sem patrí IBA verejný kľúč (sb_publishable_… alebo „anon public“).
-     Tajný kľúč (sb_secret_… / service_role) sem NIKDY nevkladajte.       */
-  supabase: {
-    url: '',
-    publishableKey: ''
-  }
+  ]
 };

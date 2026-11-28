@@ -7,7 +7,6 @@
    1. v data.js nastaví draft: false (zmizne pruh „Návrh webstránky“),
    2. z verejných stránok odstráni <meta name="robots" content="noindex, nofollow">,
       aby ich Google mohol indexovať.
-   admin.html a zrusit.html ostávajú VŽDY noindex (nemajú byť vo vyhľadávaní).
    ===================================================================== */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -15,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const back = process.argv.includes('--navrh');
-const PUBLIC = ['index.html', 'ochrana-osobnych-udajov.html', 'cookies.html', 'podmienky-objednavania.html', '404.html'];
+const PUBLIC = ['index.html', 'ochrana-osobnych-udajov.html', 'cookies.html', '404.html'];
 const META = '  <meta name="robots" content="noindex, nofollow">\n';
 
 // 1) data.js

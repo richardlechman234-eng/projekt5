@@ -27,7 +27,7 @@ Overované 21. 11. 2026.
 | Po, Ut, Št | 8:00–14:30 | všetky | – |
 | St | 13:00–18:00 | všetky | – |
 | **Pi** | **8:00–13:00** | zdravoteka, azet, navstevalekara, zzz | **e-VÚC a topdoktor: 8:00–14:30** – e-VÚC je register, ale záznam má platnosť od 2014; väčšina novších katalógov uvádza 13:00. Overiť. |
-| Chirurgický deň | utorok a štvrtok | e-VÚC, zdravoteka, zzz | použité aj v rezerváciách (stomatochirurgia len Ut/Št) |
+| Chirurgický deň | utorok a štvrtok | e-VÚC, zdravoteka, zzz | – |
 | Poisťovne | VšZP, Dôvera | e-VÚC, zdravoteka, zzz | **Union nikde potvrdená** |
 | Služby | stomatológia, preventívne prehliadky, dentálna hygiena, stomatochirurgia | e-VÚC, azet („Preventívne prehliadky, dentálna hygiena“), zdravoteka/zzz („Stomatochirurgická súkromná ambulancia“) | estetické výplne, RTG, air-flow, endodoncia – **nepotvrdené**, označené [overiť] |
 | Parkovanie | parkovisko pod terasou, 30 min zdarma, potom 1,50 €/h, bezbariérový vstup výťahom z parkoviska | navstevalekara | označené [overiť] |
@@ -50,15 +50,14 @@ Overované 21. 11. 2026.
 - **Sviatky**: 8. 5. a 15. 9. sú od 2027 opäť dni pracovného pokoja (MPSVR SR). Stav 1. 9. a 17. 11. 2027 sa nepodarilo overiť – nie sú v zozname.
 - **Poloha (lat/lng)** v schema.org je približná.
 - **Hradenie prevencie**: všeobecné pravidlo (dospelí 1× ročne, deti 2× ročne) – v texte označené na potvrdenie.
-- **Supabase**: sídlo spoločnosti v GDPR texte treba vziať z aktuálnej zmluvy DPA.
 
 ## Testovanie (21. 11. 2026)
-- Chrome (Playwright), desktop 1366×860 a mobil 390×844: chrup (myš, dotyk, klávesnica), kalendár (víkendy, minulé dni,
-  chirurgické dni, obsadené sloty), demo odoslanie, .ics, zrušenie (token, kód+telefón, limit pokusov), admin demo, cookie lišta,
+- Chrome (Playwright), desktop 1366×860 a mobil 390×844: chrup (myš, dotyk, klávesnica),
   mapa až po kliknutí/súhlase (0 externých požiadaviek pred tým), odkazy, konzola bez chýb.
-- `supabase/schema.sql` otestovaný v PGlite (PostgreSQL vo WASM): RLS, slot_taken, neplatné časy, too_many, rate limit,
   zrušenie a uvoľnenie slotu, too_late, anonymizácia, opakované spustenie skriptu.
-- Ostrý režim (booking.js + zrusit.js) otestovaný proti mock REST API nad tou istou databázou.
-- Admin v ostrom režime (prihlásenie cez Supabase Auth) **nie je otestovaný proti skutočnému Supabase** – otestovať po založení projektu.
 - Lighthouse (s gzip ako na GitHub Pages), ostrý režim: index mobil 95/100/100/100, desktop 100/100/100/100.
   V režime návrhu je SEO 60 kvôli zámernému `noindex`.
+
+## Zmena 28. 11. 2026
+- Online objednávanie (formulár, Supabase, zrušenie termínu, administrácia) odstránené – objednávanie iba telefonicky.
+- Opravené pretečenie stránky na mobile (chrup, tabuľka hodín, spodná lišta), doplnené canonical, robots.txt, sitemap.xml.
