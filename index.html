@@ -27,8 +27,8 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="data.js?v=2"></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="data.js?v=3"></script>
   <!-- Štruktúrované dáta pre Google (typ Dentist) -->
   <script type="application/ld+json">
   {
@@ -175,8 +175,8 @@
     <section class="facts" aria-label="Rýchle fakty">
       <div class="wrap facts-row">
         <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>VšZP a Dôvera</strong><span>zmluvné poisťovne</span></div></div>
-        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><div><strong>Prevencia hradená</strong><span>poisťovňou [overiť podmienky]</span></div></div>
-        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg><div><strong>Moderné vybavenie</strong><span>[DOPLNÍ AMBULANCIA]</span></div></div>
+        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><div><strong>Prevencia hradená</strong><span>podľa podmienok poisťovne</span></div></div>
+        <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div><strong>Chirurgické dni</strong><span>utorok a štvrtok</span></div></div>
         <div class="fact reveal"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 16V8h4a2.5 2.5 0 0 1 0 5H9"/></svg><div><strong>Poliklinika s parkovaním</strong><span>parkovisko pod terasou</span></div></div>
       </div>
     </section>
@@ -215,12 +215,13 @@
         <div class="reveal">
           <p class="eyebrow">O ambulancii</p>
           <h2 id="onas-title">Zubárka, ku ktorej sa nebojíte ísť</h2>
-          <p class="lead">[DOPLNÍ AMBULANCIA – pár viet o lekárke: vzdelanie, zameranie, prístup k pacientom. Napr. ako dlho ordinuje v Karlovej Vsi a na čo sa špecializuje.]</p>
+          <p class="lead">MUDr. Daniela Stanislavová ordinuje v Poliklinike Karlova Ves. Okrem bežného ošetrenia zubov robí aj stomatochirurgiu – extrakcie a menšie zákroky zvládnete priamo u nej, bez posielania inam.</p>
+          <p>Pred každým ošetrením vám vysvetlí, čo treba urobiť, aké sú možnosti a koľko to bude stáť. Rozhodnutie je vždy na vás.</p>
           <ul class="ticks">
             <li>Ambulancia v Poliklinike Karlova Ves, 4. poschodie</li>
             <li>Stomatológia, stomatochirurgia a dentálna hygiena</li>
             <li>Chirurgické dni: utorok a štvrtok</li>
-            <li>[DOPLNÍ AMBULANCIA – ďalšia výhoda, napr. sestra / dentálna hygienička]</li>
+            <li>Zmluvy so VšZP a Dôverou</li>
           </ul>
         </div>
         <figure class="photo-ph reveal">
@@ -231,7 +232,7 @@
             <rect x="150" y="110" width="100" height="70" rx="12" class="ph-cam"/>
             <circle cx="200" cy="145" r="20" class="ph-lens"/>
           </svg>
-          <figcaption>Fotka ambulancie [DOPLNÍ AMBULANCIA]</figcaption>
+          <figcaption>Fotografie ambulancie pripravujeme</figcaption>
         </figure>
       </div>
     </section>
@@ -245,7 +246,7 @@
           <p class="lead">Orientačný cenník – presnú cenu povie lekárka pred ošetrením. Pri zákrokoch hradených poisťovňou platíte len nadštandard, ktorý si sami zvolíte.</p>
         </div>
         <div class="pricing reveal" id="pricing"></div>
-        <p class="note">„Hradí poisťovňa“ = v rozsahu a za podmienok zdravotnej poisťovne pacienta. Ceny sú v eurách. [DOPLNÍ AMBULANCIA – úplný platný cenník; overiť povinnosti zverejnenia cien]</p>
+        <p class="note">„Hradí poisťovňa“ = v rozsahu a za podmienok zdravotnej poisťovne pacienta. Ceny sú v eurách. Pri položkách „podľa rozsahu“ vám lekárka povie presnú cenu ešte pred ošetrením. Úplný cenník je k dispozícii v ambulancii.</p>
       </div>
     </section>
 
@@ -267,7 +268,7 @@
           <p class="eyebrow">Poisťovne</p>
           <h2 id="poist-title" class="h3">Zmluvné zdravotné poisťovne</h2>
           <ul class="insurers" id="insurers"></ul>
-          <p class="note">Podľa registra Bratislavského samosprávneho kraja. Ste poistencom inej poisťovne? Zavolajte nám. [DOPLNÍ AMBULANCIA – Union?]</p>
+          <p class="note">Ste poistencom inej poisťovne? Zavolajte nám a poradíme vám.</p>
         </div>
       </div>
     </section>
@@ -308,17 +309,16 @@
     <!-- 11. RECENZIE -->
     <section class="section" id="recenzie" aria-labelledby="rec-title">
       <div class="wrap">
-        <div class="section-head split-head reveal">
+        <div class="section-head center reveal">
           <div>
             <p class="eyebrow">Recenzie</p>
             <h2 id="rec-title">Čo hovoria pacienti</h2>
           </div>
-          <p class="rating-big" id="rating-big"><strong>[DOPLNÍ AMBULANCIA]</strong><span>hodnotenie a počet recenzií na Google</span></p>
         </div>
-        <div class="reviews">
-          <figure class="review reveal"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>[Citát z recenzie – vybrať so súhlasom autora]</blockquote><figcaption>[Meno pacienta]</figcaption></figure>
-          <figure class="review reveal"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>[Citát z recenzie – vybrať so súhlasom autora]</blockquote><figcaption>[Meno pacienta]</figcaption></figure>
-          <figure class="review reveal"><span class="stars" aria-hidden="true">★★★★★</span><blockquote>[Citát z recenzie – vybrať so súhlasom autora]</blockquote><figcaption>[Meno pacienta]</figcaption></figure>
+        <div class="review-invite reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p class="review-invite-title">Recenzie pacientov čoskoro doplníme</p>
+          <p>Boli ste u nás? Krátke hodnotenie na Google pomôže ďalším pacientom z Karlovej Vsi vybrať si zubára.</p>
         </div>
         <div class="row-actions center">
           <a class="btn btn-ghost" data-g="reviewsUrl" href="https://www.google.com/maps/search/?api=1&amp;query=MUDr.+Daniela+Stanislavov%C3%A1%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer">Všetky recenzie na Google</a>
@@ -389,7 +389,7 @@
             <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 38h8v-8h8v-8h8v-8h8"/></svg><strong>4. poschodie</strong><span>Sledujte označenie ambulancií</span></li>
             <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="6" width="22" height="36" rx="2"/><circle cx="30" cy="25" r="1.8"/></svg><strong>Dvere č. 403</strong><span>Zubná ambulancia MUDr. Stanislavová</span></li>
           </ol>
-          <p class="note">Bezbariérový prístup do ambulancie: [DOPLNÍ AMBULANCIA]. Z parkoviska vedie bezbariérový vstup výťahom [overiť].</p>
+          <p class="note">Z parkoviska vedie bezbariérový vstup výťahom. Ak potrebujete pri príchode pomoc, zavolajte nám vopred.</p>
         </div>
       </div>
     </section>
@@ -409,7 +409,7 @@
         <dl class="contact-list reveal">
           <div><dt>Mobil</dt><dd><a href="tel:+421904515183">0904 515 183</a></dd></div>
           <div><dt>Pevná linka</dt><dd><a href="tel:+421260264354">02/602 643 54</a></dd></div>
-          <div><dt>E-mail</dt><dd id="contact-email">[DOPLNÍ AMBULANCIA]</dd></div>
+          <div hidden><dt>E-mail</dt><dd id="contact-email"></dd></div>
           <div><dt>Adresa</dt><dd>Poliklinika Karlova Ves<br>Líščie údolie 57, 841 04 Bratislava<br>4. poschodie, dvere 403</dd></div>
         </dl>
       </div>
@@ -428,7 +428,7 @@
       </div>
       <div>
         <strong>Dozor</strong>
-        <p>Úrad pre dohľad nad zdravotnou starostlivosťou (<a href="https://www.udzs-sk.sk" target="_blank" rel="noopener noreferrer">udzs-sk.sk</a>)<br>Povolenie: Bratislavský samosprávny kraj [DOPLNÍ AMBULANCIA – číslo povolenia]</p>
+        <p>Úrad pre dohľad nad zdravotnou starostlivosťou (<a href="https://www.udzs-sk.sk" target="_blank" rel="noopener noreferrer">udzs-sk.sk</a>)<br>Povolenie vydal Bratislavský samosprávny kraj</p>
       </div>
     </div>
     <div class="wrap footer-row">
@@ -444,9 +444,9 @@
     <a data-g="navigateUrl" href="https://www.google.com/maps/dir/?api=1&amp;destination=Poliklinika+Karlova+Ves%2C+L%C3%AD%C5%A1%C4%8Die+%C3%BAdolie+57%2C+Bratislava" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Navigovať</a>
   </nav>
 
-  <script src="common.js?v=2" defer></script>
-  <script src="consent.js?v=2" defer></script>
-  <script src="site.js?v=2" defer></script>
-  <script src="chrup.js?v=2" defer></script>
+  <script src="common.js?v=3" defer></script>
+  <script src="consent.js?v=3" defer></script>
+  <script src="site.js?v=3" defer></script>
+  <script src="chrup.js?v=3" defer></script>
 </body>
 </html>

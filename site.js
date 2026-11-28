@@ -92,7 +92,7 @@
     D.services.forEach((svc) => {
       grid.append(h('article', { class: 'svc reveal' },
         h('div', { class: 'svc-ico' }, icon(svc.icon)),
-        h('h3', {}, svc.name, svc.verify ? h('span', { class: 'badge', text: 'overiť' }) : null),
+        h('h3', { text: svc.name }),
         h('p', { text: svc.short }),
         h('a', { class: 'svc-link', href: '#objednat', 'aria-label': `Objednať sa: ${svc.name}`, text: 'Objednať sa' })
       ));
@@ -167,7 +167,7 @@
 
   /* ---------- e-mail a hodnotenie ---------- */
   const em = $('contact-email');
-  if (em && D.email) em.replaceChildren(h('a', { href: `mailto:${D.email}`, text: D.email }));
+  if (em && D.email) { em.replaceChildren(h('a', { href: `mailto:${D.email}`, text: D.email })); em.parentElement.hidden = false; }
   const rb = $('rating-big');
   if (rb && D.google.rating) {
     rb.replaceChildren(

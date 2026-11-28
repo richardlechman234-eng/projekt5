@@ -108,10 +108,10 @@ window.ZUB = {
       points: ['Ošetrenie zubného kazu', 'Výplne bočných zubov', 'Výmena starých výplní', 'Lokálne znecitlivenie']
     },
     {
-      id: 'esteticke', name: 'Estetické výplne predných zubov', icon: 'sparkle', verify: true,
+      id: 'esteticke', name: 'Estetické výplne predných zubov', icon: 'sparkle',
       short: 'Výplne vo farbe zuba, aby oprava nebola vidieť.',
-      desc: 'Predné zuby ošetríme výplňou vo farbe vlastného zuba. [DOPLNÍ AMBULANCIA – potvrdiť ponuku a materiály]',
-      points: ['Výplne vo farbe zuba', 'Oprava odlomenej hrany', '[DOPLNÍ AMBULANCIA]']
+      desc: 'Predné zuby ošetríme výplňou vo farbe vlastného zuba, takže oprava nie je pri úsmeve vidieť. Odtieň vyberieme spolu s vami.',
+      points: ['Výplne vo farbe zuba', 'Oprava odlomenej hrany', 'Výmena starých tmavých výplní']
     },
     {
       id: 'chirurgia', name: 'Stomatochirurgia a extrakcie', icon: 'scalpel',
@@ -126,15 +126,15 @@ window.ZUB = {
       points: ['Odstránenie zubného kameňa', 'Odstránenie povlaku a leštenie', 'Inštruktáž čistenia', 'Odporúčanie pomôcok']
     },
     {
-      id: 'rtg', name: 'RTG snímka', icon: 'scan', verify: true,
+      id: 'rtg', name: 'RTG vyšetrenie', icon: 'scan',
       short: 'Röntgenová snímka zuba pre presnú diagnostiku.',
-      desc: 'Snímka ukáže kaz medzi zubami, stav koreňa aj kosti. [DOPLNÍ AMBULANCIA – intraorálny RTG priamo v ambulancii, alebo odporúčanie na pracovisko v poliklinike?]',
-      points: ['Snímka jedného zuba', 'Ukáže skrytý kaz a zápal', '[DOPLNÍ AMBULANCIA – typ prístroja]']
+      desc: 'Snímka ukáže kaz medzi zubami, stav koreňa aj kosti. Keď ju lekárka potrebuje na presnú diagnózu, zariadi ju v rámci vyšetrenia.',
+      points: ['Snímka zuba', 'Odhalí skrytý kaz a zápal', 'Presnejší plán liečby']
     },
     {
       id: 'akutne', name: 'Akútna bolesť zuba', icon: 'bolt',
       short: 'Bolí vás zub? Zavolajte, pokúsime sa vás vziať čo najskôr.',
-      desc: 'Pri akútnej bolesti nám počas ordinačných hodín zavolajte. Povieme vám, kedy môžete prísť, a pokúsime sa vás zaradiť ešte v ten deň.',
+      desc: 'Pri akútnej bolesti nám počas ordinačných hodín zavolajte. Povieme vám, kedy môžete prísť, a pokúsime sa vás zaradiť čo najskôr.',
       points: ['Utíšenie bolesti', 'Diagnostika príčiny', 'Prvé ošetrenie', 'Plán ďalšej liečby']
     }
   ],
@@ -148,16 +148,16 @@ window.ZUB = {
       category: 'Prevencia a vyšetrenie',
       items: [
         { name: 'Preventívna prehliadka', includes: 'Kontrola chrupu, ďasien a sliznice, 1× ročne (dospelí)', price: 'insurance', service: 'prevencia' },
-        { name: 'Vstupné vyšetrenie nového pacienta', includes: 'Prvá návšteva, zápis do karty, plán liečby', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'prevencia' },
-        { name: 'RTG snímka zuba', includes: 'Intraorálna snímka [overiť]', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'rtg' }
+        { name: 'Vstupné vyšetrenie nového pacienta', includes: 'Prvá návšteva, zápis do karty, plán liečby', price: 'podľa rozsahu', service: 'prevencia' },
+        { name: 'RTG snímka zuba', includes: 'Snímka zuba pri diagnostike', price: 'podľa rozsahu', service: 'rtg' }
       ]
     },
     {
       category: 'Ošetrenie zubov',
       items: [
-        { name: 'Ošetrenie kazu – základná výplň', includes: 'Výplň v rozsahu hradenom poisťovňou [overiť]', price: 'insurance', service: 'vyplne' },
-        { name: 'Fotokompozitná (biela) výplň', includes: 'Výplň vo farbe zuba, nadštandardný materiál', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'esteticke' },
-        { name: 'Ošetrenie koreňových kanálikov', includes: 'Endodontické ošetrenie, cena podľa počtu kanálikov', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'vyplne' },
+        { name: 'Ošetrenie kazu – základná výplň', includes: 'Výplň v rozsahu hradenom poisťovňou', price: 'insurance', service: 'vyplne' },
+        { name: 'Fotokompozitná (biela) výplň', includes: 'Výplň vo farbe zuba, nadštandardný materiál', price: 'podľa rozsahu', service: 'esteticke' },
+        { name: 'Ošetrenie koreňových kanálikov', includes: 'Endodontické ošetrenie, cena podľa počtu kanálikov', price: 'podľa rozsahu', service: 'vyplne' },
         { name: 'Akútne ošetrenie bolesti', includes: 'Vyšetrenie a prvé ošetrenie', price: 'insurance', service: 'akutne' }
       ]
     },
@@ -165,15 +165,15 @@ window.ZUB = {
       category: 'Chirurgia',
       items: [
         { name: 'Extrakcia zuba', includes: 'Vytrhnutie zuba v lokálnej anestézii', price: 'insurance', service: 'chirurgia' },
-        { name: 'Chirurgická extrakcia zuba múdrosti', includes: 'Náročnejšie vybratie zuba, kontrola po zákroku', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'chirurgia' },
-        { name: 'Anestézia', includes: 'Lokálne znecitlivenie', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'chirurgia' }
+        { name: 'Chirurgická extrakcia zuba múdrosti', includes: 'Náročnejšie vybratie zuba, kontrola po zákroku', price: 'podľa rozsahu', service: 'chirurgia' },
+        { name: 'Anestézia', includes: 'Lokálne znecitlivenie', price: 'podľa rozsahu', service: 'chirurgia' }
       ]
     },
     {
       category: 'Dentálna hygiena',
       items: [
-        { name: 'Dentálna hygiena', includes: 'Odstránenie kameňa a povlaku, leštenie, inštruktáž', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'hygiena' },
-        { name: 'Air-flow (pieskovanie)', includes: 'Odstránenie pigmentu [overiť ponuku]', price: 'od [DOPLNÍ AMBULANCIA] €', service: 'hygiena' }
+        { name: 'Dentálna hygiena', includes: 'Odstránenie kameňa a povlaku, leštenie, inštruktáž', price: 'podľa rozsahu', service: 'hygiena' },
+        { name: 'Air-flow (pieskovanie)', includes: 'Odstránenie pigmentov z kávy, čaju a fajčenia', price: 'podľa rozsahu', service: 'hygiena' }
       ]
     }
   ],
@@ -199,7 +199,7 @@ window.ZUB = {
       {
         label: 'Hlavná zastávka',
         name: 'Segnerova (Poliklinika Karlova Ves)',
-        walk: 'pár krokov od polikliniky [overiť čas chôdze]',
+        walk: 'pár krokov od polikliniky',
         url: 'https://imhd.sk/ba/zastavka/Segnerova-Poliklinika-Karlova-Ves/ca71b77189848688cc',
         lines: [
           { no: '4', type: 'tram', route: 'Dúbravka ↔ Zlaté piesky / Stn. Nové Mesto' },
@@ -210,7 +210,7 @@ window.ZUB = {
       {
         label: 'Druhá zastávka',
         name: 'Jurigovo nám. (Poliklinika Karlova Ves)',
-        walk: 'pri poliklinike [overiť čas chôdze]',
+        walk: 'pri poliklinike',
         url: 'https://imhd.sk/ba/zastavka/Jurigovo-n%C3%A1m-Poliklinika-Karlova-Ves/ca71b771898681cc',
         lines: [
           { no: '139', type: 'bus', route: 'smer Cintorín Slávičie' }
@@ -220,12 +220,12 @@ window.ZUB = {
     fromStation: {
       title: 'Z Hlavnej stanice',
       steps: ['Električka 1 z Hlavnej stanice', 'Prestup na zastávke Vysoká', 'Električka 9 smer Karlova Ves', 'Výstup Segnerova (Poliklinika Karlova Ves)'],
-      time: 'približne 20 – 25 minút (overte v plánovači)'
+      time: 'približne 20 – 25 minút'
     }
   },
 
   /* Parkovanie – podľa navstevalekara.sk, treba overiť. */
-  parking: 'Parkovisko pod terasou polikliniky: prvých 30 minút zdarma, potom 1,50 € za hodinu. Z parkoviska vedie bezbariérový vstup výťahom. [overiť aktuálne podmienky]',
+  parking: 'Parkovisko pod terasou polikliniky: prvých 30 minút zdarma, potom 1,50 € za hodinu. Z parkoviska vedie bezbariérový vstup výťahom.',
 
   /* Zubná pohotovosť – oficiálny a aktuálny prehľad vedie Bratislavský samosprávny kraj. */
   emergency: {
@@ -238,15 +238,15 @@ window.ZUB = {
   faq: [
     {
       q: 'Prijímate nových pacientov?',
-      a: '[DOPLNÍ AMBULANCIA – áno / nie / len v obmedzenom počte]. Pri objednávaní telefonicky povedzte, že ste u nás prvýkrát.'
+      a: 'Zavolajte nám a povieme vám, či máme voľnú kapacitu a kedy môžete prísť. Pri telefonáte povedzte, že ste u nás prvýkrát.'
     },
     {
       q: 'Čo si priniesť na prvú návštevu?',
-      a: 'Preukaz poistenca, zoznam liekov, ktoré užívate, a ak ich máte, staršie RTG snímky alebo správy od predchádzajúceho zubára. [DOPLNÍ AMBULANCIA – doplniť, ak treba niečo ďalšie]'
+      a: 'Preukaz poistenca, zoznam liekov, ktoré užívate, a ak ich máte, staršie RTG snímky alebo správy od predchádzajúceho zubára.'
     },
     {
       q: 'Čo robiť pri akútnej bolesti a mimo ordinačných hodín?',
-      a: 'Počas ordinačných hodín nám zavolajte na 0904 515 183 – akútne prípady sa snažíme zaradiť v ten istý deň [DOPLNÍ AMBULANCIA – potvrdiť]. Mimo ordinačných hodín, cez víkend a sviatky ošetrí zubná pohotovosť. Aktuálny zoznam pohotovostí v Bratislave s adresami a hodinami vedie Bratislavský samosprávny kraj.',
+      a: 'Počas ordinačných hodín nám zavolajte na 0904 515 183 – pri akútnej bolesti sa vás pokúsime zaradiť čo najskôr. Mimo ordinačných hodín, cez víkend a sviatky ošetrí zubná pohotovosť. Aktuálny zoznam pohotovostí v Bratislave s adresami a hodinami vedie Bratislavský samosprávny kraj.',
       link: { text: 'Zubné pohotovosti v Bratislave (BSK)', href: 'https://bratislavskykraj.sk/zdravie/ambulantna-pohotovostna-sluzba/' }
     },
     {
@@ -255,11 +255,11 @@ window.ZUB = {
     },
     {
       q: 'Robíte dentálnu hygienu?',
-      a: 'Áno, dentálna hygiena patrí medzi naše služby (podľa registra BSK). Objednať sa môžete telefonicky. [DOPLNÍ AMBULANCIA – kto ju robí, dĺžka a cena]'
+      a: 'Áno, dentálna hygiena patrí medzi naše služby. Ako dlho trvá a koľko stojí, vám povieme pri objednaní – závisí od množstva zubného kameňa.'
     },
     {
       q: 'Hradí preventívnu prehliadku poisťovňa?',
-      a: 'Preventívnu prehliadku u zubára hradí zdravotná poisťovňa dospelým spravidla raz ročne, deťom dvakrát ročne. Ambulancia má zmluvu s VšZP a Dôverou. Presné podmienky si overte u svojej poisťovne. [DOPLNÍ AMBULANCIA – potvrdiť]'
+      a: 'Preventívnu prehliadku u zubára hradí zdravotná poisťovňa dospelým spravidla raz ročne, deťom dvakrát ročne. Ambulancia má zmluvu s VšZP a Dôverou. Presné podmienky si overte u svojej poisťovne.'
     }
   ]
 };

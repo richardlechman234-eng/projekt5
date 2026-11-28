@@ -347,8 +347,6 @@ p { margin: 0 0 1em; }
 .svc .svc-link { text-decoration: none; align-self: flex-start; background: none; border: 0; padding: 4px 0; font: 600 .95rem var(--text); color: var(--teal); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
 .svc .svc-link:hover { color: var(--teal-d); gap: 10px; }
 .svc .svc-link::after { content: "→"; transition: transform .2s; }
-.badge { display: inline-block; font-size: .72rem; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: var(--warn-bg); color: var(--warn); margin-left: 6px; vertical-align: middle; }
-.badge-teal { background: var(--mint); color: var(--teal-d); }
 
 /* ---------- fotka (zástupná) ---------- */
 .photo-ph { margin: 0; border-radius: var(--radius); overflow: hidden; position: relative; box-shadow: var(--shadow-l); }
@@ -431,16 +429,10 @@ details[open] > summary .chev { transform: rotate(180deg); background: var(--min
 .call-alert a { color: inherit; font-weight: 700; }
 
 /* ---------- recenzie ---------- */
-.rating-big { display: grid; text-align: right; margin: 0; }
-.rating-big strong { font: 560 1.5rem var(--display); color: var(--deep); }
-.rating-big span { color: var(--muted); font-size: .9rem; }
-.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.review { margin: 0; background: var(--surface); border-radius: var(--radius); padding: 28px; border: 1px solid var(--line); box-shadow: var(--shadow); position: relative; }
-.review::before { content: "“"; position: absolute; right: 22px; top: 4px; font: 600 5rem/1 var(--display); color: var(--mint-2); }
-.review .stars { color: #d9a400; letter-spacing: 3px; }
-.review blockquote { margin: 12px 0 16px; font: 400 1.05rem/1.5 var(--display); color: var(--ink); font-style: italic; }
-.review figcaption { font-weight: 600; color: var(--muted); font-size: .9rem; }
-@media (max-width: 860px) { .reviews { grid-template-columns: 1fr; } .rating-big { text-align: left; } }
+.review-invite { max-width: 640px; margin: 0 auto 26px; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: calc(var(--radius) + 4px); padding: clamp(26px, 5vw, 44px); box-shadow: var(--shadow); }
+.review-invite .stars { color: #d9a400; letter-spacing: 4px; font-size: 1.2rem; }
+.review-invite-title { font: 560 clamp(1.3rem, 2.6vw, 1.6rem)/1.25 var(--display); color: var(--deep); margin: 10px 0 8px; }
+.review-invite p:last-child { color: var(--muted); margin: 0; }
 
 /* ---------- FAQ ---------- */
 .faq-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(28px, 5vw, 70px); }
@@ -555,7 +547,6 @@ dialog[open] { animation: cardIn .3s var(--ease); }
 .doc table { border-collapse: collapse; width: 100%; font-size: .94rem; margin: 1em 0; }
 .doc th, .doc td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
 .doc th { background: var(--mint); }
-.legal-warn { background: var(--warn-bg); color: var(--warn); border: 1px solid #ecd39d; border-radius: 14px; padding: 14px 18px; font-weight: 500; }
 .simple-nav { border-bottom: 1px solid var(--line); background: var(--bg); }
 .err-page { min-height: 70vh; display: grid; place-items: center; text-align: center; padding: 40px 16px; }
 .err-page svg { width: 160px; height: 160px; }
