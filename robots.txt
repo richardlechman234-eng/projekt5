@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://richardlechman234-eng.github.io/projekt5/sitemap.xml
+Sitemap: https://zubar-stanislavova.netlify.app/sitemap.xml

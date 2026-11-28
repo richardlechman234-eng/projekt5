@@ -30,7 +30,12 @@ python -m http.server 8000
 
 Objednávanie je **iba telefonické** – web nemá formulár, databázu ani administráciu.
 
-## Nasadenie na GitHub Pages
+## Nasadenie
+
+Web beží na Netlify: https://zubar-stanislavova.netlify.app/ (priečinok sa nasadí príkazom `npx netlify-cli deploy --prod --dir <priečinok> --site zubar-stanislavova`).
+`_headers` nastavuje bezpečnostné hlavičky a v režime návrhu aj `X-Robots-Tag: noindex` – pri spustení ostrého webu ho odstráňte.
+
+### Alternatíva: GitHub Pages
 
 1. Vytvorte repozitár (napr. `projekt5`) a nahrajte doň obsah priečinka.
 2. GitHub → **Settings → Pages → Build and deployment → Source: Deploy from a branch**, vetva `main`, priečinok `/ (root)`.

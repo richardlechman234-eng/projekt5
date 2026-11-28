@@ -34,7 +34,7 @@ window.ZUB = {
   slogan: 'Zdravý úsmev bez stresu.',
   ico: '31759904',
   email: '',                         // [DOPLNÍ AMBULANCIA] – e-mail pre pacientov (prázdne = nezobrazí sa)
-  web: 'https://richardlechman234-eng.github.io/projekt5/',   // adresa webu
+  web: 'https://zubar-stanislavova.netlify.app/',   // adresa webu
 
   phone: '+421904515183',            // hlavné číslo (mobil) – použije sa v tlačidlách „Zavolať“
   phoneDisplay: '0904 515 183',

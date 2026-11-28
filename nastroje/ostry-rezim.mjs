@@ -41,4 +41,13 @@ for (const f of PUBLIC) {
   }
   fs.writeFileSync(p, html);
 }
+// 3) _headers (Netlify): X-Robots-Tag noindex
+const hp = path.join(root, '_headers');
+if (fs.existsSync(hp)) {
+  let hd = fs.readFileSync(hp, 'utf8');
+  const has = /X-Robots-Tag: noindex/.test(hd);
+  if (!back && has) { hd = hd.replace(/[ \t]*X-Robots-Tag: noindex, nofollow\r?\n/, ''); console.log('_headers: X-Robots-Tag odstránený'); }
+  else if (back && !has) { hd = hd.replace(/(frame-ancestors 'none'\r?\n)/, '$1  X-Robots-Tag: noindex, nofollow\n'); console.log('_headers: X-Robots-Tag pridaný'); }
+  fs.writeFileSync(hp, hd);
+}
 console.log('\nHotovo. Nezabudnite zvýšiť ?v= v HTML (README → Cache) a nahrať zmeny.');
